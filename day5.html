@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Properties Example</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            height: 300px;
+            border: 2px solid black;
+        }
+        .box {
+            background-size: cover;
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            border: 2px solid burlywood;
+            text-align: center;
+            line-height: 100px;
+        }
+        .box1 {
+            background-image:url(seed1.jpeg)
+        }
+        .box2 {
+            background-image: url(seed2.jpeg);
+        }
+        .box3 {
+            background-image: url(seed.jpeg);
+        }
+        .box4 {
+            background-image: url(seed4.jpeg);
+        }
+        .box5 {
+            background-image: url(seed5.jpeg);
+        }
+    </style>
+</head>
+<body>
+    <h2>seed grow</h2>
+    <div class="container">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+        <div class="box box5"></div>
+    </div>
+</body>
+</html>

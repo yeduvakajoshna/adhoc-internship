@@ -1,0 +1,97 @@
+Map
+let nummbers = [1, 2, 3];
+let result = nummbers.map((num) => {
+    return num * 2;
+});
+console.log(result);
+Filtering
+ let numbers = [20, 21, 27, 15, 19];
+let result = numbers.filter((num) => {
+    return num > 21;
+});
+console.log(result);
+splice
+let colors = ["Red", "Blue", "Green"];
+colors.splice(2,1);
+console.log(colors);
+ slice
+ let numbers = [10, 20, 30, 40];
+let result = numbers.slice(1, 3);
+console.log(result);
+include
+let fruits = ["Apple", "Banana", "Mango"];
+console.log(fruits.includes("cherry"));
+Important string methods
+CharAt
+ let text = "I am learning JavaScript";
+console.log(text.charAt(9));
+ charCodeAt
+ let text = "Charishma";
+console.log(text.charCodeAt(4));
+Replace
+ let text = "I like me";
+console.log(text.replace("me", "you"));
+ Indexed let text = "JavaScript";
+console.log(text.indexOf("S"));
+ trim
+ let text = "  HelloWorld   ";
+console.log(text.trim());
+ Imp Obj metho
+ Obj.keys
+ let student = {
+    name: "Cherry",
+    age: 19,
+    course: "JavaScript"
+};
+console.log(Object.keys(student));
+ Object.values
+ let student = {
+    name: "Cherry",
+    age: 19,
+    course: "JavaScript"
+};
+console.log(Object.values(student));
+ hasownproperty
+ let student = {
+    name: "Cherry",
+    age: 19,
+};
+console.log(student.hasOwnProperty("corse"));
+ obj.entries
+ let student = {
+name: "Vamsi",
+age: 22
+};
+console.log(Object.entries(student));
+
+
+
+function greet(){
+console.log("Hello");
+}
+greet();
+
+function add(a, b){
+return a + b;
+}
+ 
+console.log(add(2, 3));
+console.log(add(4, 5));
+
+const add = (a, b) => {
+return a + b;
+};
+ 
+console.log(add(5, 5));
+console.log(add(10, 5));
+
+function greet(name, callback){
+console.log("Hello" + name);
+callback();
+}
+ 
+function done(){
+console.log("Task Completed");
+}
+ 
+greet("Vamsi", done);
